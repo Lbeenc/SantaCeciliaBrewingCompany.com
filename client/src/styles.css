@@ -98,6 +98,11 @@ img { max-width: 100%; display: block; }
 }
 .photo.dark { background: repeating-linear-gradient(135deg, #2C2B27 0 10px, #292824 10px 20px); }
 .photo img { width: 100%; height: 100%; object-fit: cover; }
+.photo.has-img { position: relative; padding: 0; overflow: hidden; }
+.photo.has-img img { position: absolute; inset: 0; display: block; }
+.gallery { list-style: none; margin: 56px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 24px; }
+.gallery .photo { aspect-ratio: 3 / 4; }
+.gallery .mono-sm { display: block; margin-top: 10px; color: var(--char-muted); }
 .photo-tag { font-family: var(--mono); font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; background: var(--paper); color: var(--ink-2); padding: 6px 10px; }
 
 /* ---------- beer glass swatch ---------- */

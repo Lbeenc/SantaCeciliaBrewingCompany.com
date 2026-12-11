@@ -12,8 +12,8 @@ export function Stats({ summary }: { summary?: SiteSummary }) {
 
   return (
     <section aria-label="By the numbers" className="wrap">
-      <div className="photo stats-photo">
-        <span className="photo-tag">Photo · a brew day at home</span>
+      <div className="photo stats-photo has-img">
+        <img src="/photos/brew-day-patio.webp" alt="Kettles and a burner set up on the patio for a brew day at home" loading="lazy" />
       </div>
       <dl className="stats">
         {items.map(([label, value]) => (

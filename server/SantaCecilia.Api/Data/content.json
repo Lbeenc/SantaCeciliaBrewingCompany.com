@@ -115,6 +115,20 @@
       "tickets": "Details at timothystl.org",
       "url": "https://timothystl.org/",
       "pouring": []
+    },
+    {
+      "id": "weihnachtsmarkt-2027",
+      "name": "Weihnachtsmarkt – Christmas Market",
+      "date": "2027-12-05",
+      "month": "2027-12",
+      "startTime": null,
+      "endTime": null,
+      "venue": "Timothy Lutheran Church",
+      "address": "6704 Fyler Ave, St. Louis, MO 63139",
+      "booth": null,
+      "tickets": "Details at timothystl.org",
+      "url": "https://timothystl.org/",
+      "pouring": []
     }
   ],
   "logbook": [
