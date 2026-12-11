@@ -1,7 +1,7 @@
 {
   "site": {
     "brewerName": "Timothy Been",
-    "town": "HighRidge, Missouri",
+    "town": "High Ridge, Missouri",
     "brewingSince": null,
     "batchSizeGallons": null,
     "nextBrewDay": null,
@@ -10,48 +10,35 @@
   },
   "batches": [
     {
+      "number": 7,
+      "name": "Honey Badger",
+      "style": "Northern English Brown",
+      "abv": null,
+      "ibu": null,
+      "color": "#6B3A1E",
+      "stage": "ready",
+      "brewedOn": null,
+      "packagedOn": null,
+      "plannedFor": null,
+      "notes": null
+    },
+    {
+      "number": 6,
+      "name": "Crabby Tina",
+      "style": "Cranapple Cider",
+      "abv": null,
+      "ibu": null,
+      "color": "#B8323A",
+      "stage": "ready",
+      "brewedOn": null,
+      "packagedOn": null,
+      "plannedFor": null,
+      "notes": null
+    },
+    {
       "number": 5,
-      "name": "[Beer name]",
-      "style": "Oatmeal Stout",
-      "abv": null,
-      "ibu": null,
-      "color": "#3A2416",
-      "stage": "planned",
-      "brewedOn": null,
-      "packagedOn": null,
-      "plannedFor": null,
-      "notes": null
-    },
-    {
-      "number": 4,
-      "name": "[Beer name]",
-      "style": "Belgian Dubbel",
-      "abv": null,
-      "ibu": null,
-      "color": "#7A3B1A",
-      "stage": "fermenting",
-      "brewedOn": null,
-      "packagedOn": null,
-      "plannedFor": null,
-      "notes": null
-    },
-    {
-      "number": 3,
-      "name": "[Beer name]",
-      "style": "Czech Pilsner",
-      "abv": null,
-      "ibu": null,
-      "color": "#E3C46A",
-      "stage": "conditioning",
-      "brewedOn": null,
-      "packagedOn": null,
-      "plannedFor": null,
-      "notes": null
-    },
-    {
-      "number": 2,
-      "name": "[Beer name]",
-      "style": "Amber Ale",
+      "name": "The best beer one guy from Austria ever had",
+      "style": "Vienna Lager",
       "abv": null,
       "ibu": null,
       "color": "#B5651D",
@@ -59,12 +46,12 @@
       "brewedOn": null,
       "packagedOn": null,
       "plannedFor": null,
-      "notes": "[Tasting notes]"
+      "notes": null
     },
     {
-      "number": 1,
-      "name": "[Beer name]",
-      "style": "Hazy IPA",
+      "number": 4,
+      "name": "Chongo",
+      "style": "Citrus IPA",
       "abv": null,
       "ibu": null,
       "color": "#E9B949",
@@ -72,7 +59,46 @@
       "brewedOn": null,
       "packagedOn": null,
       "plannedFor": null,
-      "notes": "[Tasting notes]"
+      "notes": null
+    },
+    {
+      "number": 3,
+      "name": "May the Schwartz be with You",
+      "style": "Black Lager",
+      "abv": null,
+      "ibu": null,
+      "color": "#1E1410",
+      "stage": "ready",
+      "brewedOn": null,
+      "packagedOn": null,
+      "plannedFor": null,
+      "notes": null
+    },
+    {
+      "number": 2,
+      "name": "Absence of Angels",
+      "style": "PCMS",
+      "abv": null,
+      "ibu": null,
+      "color": "#C9A24A",
+      "stage": "ready",
+      "brewedOn": null,
+      "packagedOn": null,
+      "plannedFor": null,
+      "notes": null
+    },
+    {
+      "number": 1,
+      "name": "Saison de Lis",
+      "style": "Saison",
+      "abv": null,
+      "ibu": null,
+      "color": "#E8C65A",
+      "stage": "ready",
+      "brewedOn": null,
+      "packagedOn": null,
+      "plannedFor": null,
+      "notes": null
     }
   ],
   "events": [
@@ -81,6 +107,20 @@
       "name": "Weihnachtsmarkt – Christmas Market",
       "date": "2026-12-05",
       "month": "2026-12",
+      "startTime": null,
+      "endTime": null,
+      "venue": "Timothy Lutheran Church",
+      "address": "6704 Fyler Ave, St. Louis, MO 63139",
+      "booth": null,
+      "tickets": "Details at timothystl.org",
+      "url": "https://timothystl.org/",
+      "pouring": []
+    },
+    {
+      "id": "weihnachtsmarkt-2027",
+      "name": "Weihnachtsmarkt – Christmas Market",
+      "date": "2027-12-05",
+      "month": "2027-12",
       "startTime": null,
       "endTime": null,
       "venue": "Timothy Lutheran Church",

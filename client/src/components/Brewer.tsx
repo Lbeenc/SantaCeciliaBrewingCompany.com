@@ -6,8 +6,8 @@ export function Brewer({ site }: { site?: SiteInfo }) {
   return (
     <section id="brewer" className="brewer">
       <div className="wrap section split">
-        <div className="photo">
-          <span className="photo-tag">Photo · the brewer</span>
+        <div className="photo has-img">
+          <img src="/photos/brewer-market.webp" alt="Timothy Been in a Santa Cecilia beanie at the brewery's market booth" loading="lazy" />
         </div>
         <div className="brewer-copy">
           <div className="eyebrow">04 — The brewer</div>
